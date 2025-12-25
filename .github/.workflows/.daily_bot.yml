@@ -1,0 +1,47 @@
+name: Eigen-Fund Daily Runner
+
+on:
+  schedule:
+    # Runs at 5:00 AM IST (23:30 UTC previous day)
+    - cron: '30 23 * * *'
+  workflow_dispatch: # Button to force run
+
+permissions:
+  contents: write
+
+jobs:
+  run-fund:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Check out code
+      uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+
+    - name: Install Dependencies
+      run: |
+        pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Run Pipeline
+      run: |
+        python run_pipeline.py
+
+    - name: Save Data (Commit & Push)
+      run: |
+        git config --global user.name "Eigen-Bot"
+        git config --global user.email "bot@eigenfund.com"
+        
+        # FORCE ADD DATA to ensure it is tracked
+        git add data/holdings.csv
+        git add data/live_history.csv
+        git add data/fees_history.csv
+        git add data/regime_allocator_state.json
+        git add data/*.csv
+        
+        # Commit if changes exist
+        git diff --quiet && git diff --staged --quiet || (git commit -m "📈 Daily Fund Update" && git push)

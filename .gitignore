@@ -1,12 +1,22 @@
-# Python virtual environment
+# --- Python & Virtual Envs ---
 venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Jupyter checkpoints
+# --- Jupyter Notebooks ---
 .ipynb_checkpoints/
 
-# VS Code settings
+# --- Editor Settings ---
 .vscode/
+.idea/
+
+# --- Operating System Junk ---
+.DS_Store
+Thumbs.db
+
+# --- Secrets (Crucial Security) ---
+# Even if you don't have one yet, this prevents accidental leak of keys
+.env

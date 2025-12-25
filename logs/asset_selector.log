@@ -1,0 +1,20 @@
+2025-10-30 01:03:37,531 - INFO - --- Asset Selector Started ---
+2025-10-30 01:03:37,606 - INFO - Loaded data from eigen_fund_equity_prices.csv. Shape: (3773, 50)
+2025-10-30 01:03:37,611 - INFO - Calculated log returns. Total 3773 trading days.
+2025-10-30 01:03:37,713 - INFO - Calculated Sharpe, Volatility, Beta, and MDD for all assets.
+2025-10-30 01:03:37,768 - INFO - Calculated average correlation to the Manual Core picks.
+2025-10-30 01:03:37,775 - INFO - Prepared final selection tables. 4 core assets and 46 candidates.
+2025-10-30 01:05:22,193 - INFO - --- Asset Selector Started ---
+2025-10-30 01:05:22,249 - INFO - Loaded data from eigen_fund_equity_prices.csv. Shape: (3773, 50)
+2025-10-30 01:05:22,252 - INFO - Calculated log returns. Total 3773 trading days.
+2025-10-30 01:05:22,347 - INFO - Calculated Sharpe, Volatility, Beta, and MDD for all assets.
+2025-10-30 01:05:22,406 - INFO - Calculated average correlation to the Manual Core picks.
+2025-10-30 01:05:22,408 - INFO - Prepared final selection tables. 4 core assets and 46 candidates.
+2025-10-30 01:05:22,425 - INFO - --- Asset Selector Finished ---
+2025-10-30 01:08:02,485 - INFO - --- Asset Selector Started ---
+2025-10-30 01:08:02,525 - INFO - Loaded data from eigen_fund_equity_prices.csv. Shape: (3773, 50)
+2025-10-30 01:08:02,528 - INFO - Calculated log returns. Total 3773 trading days.
+2025-10-30 01:08:02,598 - INFO - Calculated Sharpe, Volatility, Beta, and MDD for all assets.
+2025-10-30 01:08:02,658 - INFO - Calculated average correlation to the Manual Core picks.
+2025-10-30 01:08:02,660 - INFO - Prepared final selection tables. 8 core assets and 42 candidates.
+2025-10-30 01:08:02,674 - INFO - --- Asset Selector Finished ---
